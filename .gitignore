@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Cache
+cache/
+
+# IDE
+.vscode/
+
+# Temporary files
+*.log

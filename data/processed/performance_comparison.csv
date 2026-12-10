@@ -1,0 +1,3 @@
+Scenario,Distance_km,Trucks_used,Estimated_time_hours,Estimated_fuel_litres,Estimated_CO2_kg
+Baseline,586.87,3,29.3435,146.7175,393.2029
+Optimized,96.98,2,4.849,24.245,64.9766
